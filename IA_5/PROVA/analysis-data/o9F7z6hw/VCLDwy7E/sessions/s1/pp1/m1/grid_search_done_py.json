@@ -1,0 +1,182 @@
+[
+    {
+        "test_score_gib": 0.9432251908396947,
+        "train_score": 0.9899274951462982,
+        "test_score": 0.9432251908396947,
+        "num_samples": 243,
+        "fit_time": 894,
+        "score_time": 293,
+        "time": 1187,
+        "parameters": {
+            "max_depth": 6,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040535454,
+        "split_id": 0
+    },
+    {
+        "test_score_gib": 0.9129358365999587,
+        "train_score": 0.9924014502815707,
+        "test_score": 0.9129358365999587,
+        "num_samples": 242,
+        "fit_time": 836,
+        "score_time": 331,
+        "time": 1167,
+        "parameters": {
+            "max_depth": 6,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040535457,
+        "split_id": 1
+    },
+    {
+        "test_score_gib": 0.9377621896705867,
+        "train_score": 0.989997171436653,
+        "test_score": 0.9377621896705867,
+        "num_samples": 242,
+        "fit_time": 832,
+        "score_time": 336,
+        "time": 1168,
+        "parameters": {
+            "max_depth": 6,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040535458,
+        "split_id": 2
+    },
+    {
+        "test_score_gib": 0.9552884615384615,
+        "train_score": 0.9885405859606102,
+        "test_score": 0.9552884615384615,
+        "num_samples": 242,
+        "fit_time": 826,
+        "score_time": 270,
+        "time": 1096,
+        "parameters": {
+            "max_depth": 6,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040535396,
+        "split_id": 3
+    },
+    {
+        "test_score_gib": 0.9589285714285714,
+        "train_score": 0.9889950183916522,
+        "test_score": 0.9589285714285714,
+        "num_samples": 242,
+        "fit_time": 889,
+        "score_time": 294,
+        "time": 1183,
+        "parameters": {
+            "max_depth": 6,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040536585,
+        "split_id": 4
+    },
+    {
+        "test_score_gib": 0.9372273718647764,
+        "train_score": 1.0,
+        "test_score": 0.9372273718647764,
+        "num_samples": 243,
+        "fit_time": 868,
+        "score_time": 372,
+        "time": 1240,
+        "parameters": {
+            "max_depth": 14,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040536709,
+        "split_id": 0
+    },
+    {
+        "test_score_gib": 0.9174403411044633,
+        "train_score": 1.0,
+        "test_score": 0.9174403411044633,
+        "num_samples": 242,
+        "fit_time": 860,
+        "score_time": 261,
+        "time": 1121,
+        "parameters": {
+            "max_depth": 14,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040536599,
+        "split_id": 1
+    },
+    {
+        "test_score_gib": 0.9434701877449969,
+        "train_score": 1.0,
+        "test_score": 0.9434701877449969,
+        "num_samples": 242,
+        "fit_time": 887,
+        "score_time": 446,
+        "time": 1333,
+        "parameters": {
+            "max_depth": 14,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040536820,
+        "split_id": 2
+    },
+    {
+        "test_score_gib": 0.9601648351648351,
+        "train_score": 1.0,
+        "test_score": 0.9601648351648351,
+        "num_samples": 242,
+        "fit_time": 542,
+        "score_time": 178,
+        "time": 720,
+        "parameters": {
+            "max_depth": 14,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040537311,
+        "split_id": 3
+    },
+    {
+        "test_score_gib": 0.9644917582417583,
+        "train_score": 1.0,
+        "test_score": 0.9644917582417583,
+        "num_samples": 242,
+        "fit_time": 499,
+        "score_time": 160,
+        "time": 659,
+        "parameters": {
+            "max_depth": 14,
+            "max_features": "sqrt",
+            "min_samples_leaf": 1,
+            "n_estimators": 100,
+            "min_samples_split": 3
+        },
+        "done_at": 1772040537288,
+        "split_id": 4
+    }
+]

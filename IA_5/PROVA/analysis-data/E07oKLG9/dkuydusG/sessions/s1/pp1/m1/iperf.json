@@ -1,0 +1,38 @@
+{
+    "modelInputNRows": 1211,
+    "modelInputNCols": 31,
+    "modelInputIsSparse": false,
+    "modelInputMemory": 300328,
+    "usedGridSearch": true,
+    "gridSize": 2,
+    "gridBestScore": 0.5765998180824738,
+    "gridCells": [
+        {
+            "params": {
+                "hidden_layers": 2,
+                "lr": 0.001,
+                "units": 16
+            },
+            "score": 0.5765998180824738,
+            "scoreStd": 0.11368426244876768,
+            "fitTime": 24.0368,
+            "fitTimeStd": 1.036574242396559,
+            "scoreTime": 0.5832,
+            "scoreTimeStd": 0.06079605250343151
+        },
+        {
+            "params": {
+                "hidden_layers": 2,
+                "lr": 0.001,
+                "units": 8
+            },
+            "score": 0.5540729654289122,
+            "scoreStd": 0.01465152972905496,
+            "fitTime": 15.6284,
+            "fitTimeStd": 7.844134690327544,
+            "scoreTime": 0.3638,
+            "scoreTimeStd": 0.24021606940419285
+        }
+    ],
+    "probaAware": true
+}

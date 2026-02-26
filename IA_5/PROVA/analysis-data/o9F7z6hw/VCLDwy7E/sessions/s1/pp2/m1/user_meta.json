@@ -1,0 +1,41 @@
+{
+  "starred": false,
+  "clusterMetas": {},
+  "customMeta": {
+    "kv": {}
+  },
+  "tags": [],
+  "activeClassifierThreshold": 0.425,
+  "description": "",
+  "name": "Logistic Regression (s1)",
+  "labels": [
+    {
+      "key": "trainDataset:dataset-name",
+      "value": "dataset_previsione_domanda_prepared_windows_prepared"
+    },
+    {
+      "key": "testDataset:dataset-name",
+      "value": "dataset_previsione_domanda_prepared_windows_prepared"
+    },
+    {
+      "key": "evaluationDataset:dataset-name",
+      "value": "dataset_previsione_domanda_prepared_windows_prepared"
+    },
+    {
+      "key": "model:algorithm",
+      "value": "LOGISTIC_REGRESSION"
+    },
+    {
+      "key": "model:name",
+      "value": "Logistic Regression (s1)"
+    },
+    {
+      "key": "model:date",
+      "value": "2026-02-25T17:28:56.774+0000"
+    },
+    {
+      "key": "evaluation:date",
+      "value": "2026-02-25T17:28:56.774+0000"
+    }
+  ]
+}

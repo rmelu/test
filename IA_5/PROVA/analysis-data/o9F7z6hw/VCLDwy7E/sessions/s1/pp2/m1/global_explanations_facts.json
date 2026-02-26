@@ -1,0 +1,73 @@
+{
+    "perClassFacts": {
+        "unique": {
+            "marketing_budget": {
+                "impact": 1.2042869649320704,
+                "rank": 1,
+                "feature": "marketing_budget",
+                "correlation": 0.8030833500328352,
+                "type": "NUMERICAL"
+            },
+            "material_quality": {
+                "impact": 0.9217635925107849,
+                "rank": 2,
+                "feature": "material_quality",
+                "correlation": 0.885445034993511,
+                "type": "NUMERICAL"
+            },
+            "customer_reviews": {
+                "impact": 0.8114099932358604,
+                "rank": 3,
+                "feature": "customer_reviews",
+                "correlation": 0.9293930480935032,
+                "type": "NUMERICAL"
+            },
+            "competition_level": {
+                "impact": 0.6768072742232695,
+                "rank": 4,
+                "feature": "competition_level",
+                "correlation": -0.8601665563601176,
+                "type": "NUMERICAL"
+            },
+            "price": {
+                "impact": 0.5718981626270921,
+                "rank": 5,
+                "feature": "price",
+                "correlation": -0.874032316463207,
+                "type": "NUMERICAL"
+            },
+            "shipping_cost": {
+                "impact": 0.4894717691180051,
+                "rank": 6,
+                "feature": "shipping_cost",
+                "correlation": -0.8800112162485578,
+                "type": "NUMERICAL"
+            },
+            "w2_price_max": {
+                "impact": 0.4859507582097818,
+                "rank": 7,
+                "feature": "w2_price_max",
+                "correlation": -0.8767172406382936,
+                "type": "NUMERICAL"
+            },
+            "category": {
+                "impact": 0.030724720092778733,
+                "rank": 14,
+                "feature": "category",
+                "positiveCategoricalValue": "Apparel",
+                "negativeCategoricalValue": "Electronics",
+                "infoGain": 0.6730116670092565,
+                "type": "CATEGORICAL"
+            },
+            "season": {
+                "impact": 0.024488193132386735,
+                "rank": 15,
+                "feature": "season",
+                "positiveCategoricalValue": "Summer",
+                "negativeCategoricalValue": "Spring",
+                "infoGain": 0.5432727813369008,
+                "type": "CATEGORICAL"
+            }
+        }
+    }
+}

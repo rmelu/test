@@ -1,0 +1,160 @@
+{
+    "modelInputNRows": 1211,
+    "modelInputNCols": 27,
+    "modelInputIsSparse": false,
+    "modelInputMemory": 261576,
+    "usedGridSearch": true,
+    "gridSize": 5,
+    "gridBestScore": 0.953180351790815,
+    "gridCells": [
+        {
+            "params": {
+                "C": 0.1,
+                "penalty": "l2"
+            },
+            "score": 0.9497334458872617,
+            "scoreStd": 0.010180253777599818,
+            "fitTime": 0.0242,
+            "fitTimeStd": 0.0057758116312774605,
+            "scoreTime": 0.0268,
+            "scoreTimeStd": 0.0034871191548325386
+        },
+        {
+            "params": {
+                "C": 0.01,
+                "penalty": "l2"
+            },
+            "score": 0.9376157119392632,
+            "scoreStd": 0.008571646756750345,
+            "fitTime": 0.0228,
+            "fitTimeStd": 0.003969886648255842,
+            "scoreTime": 0.0318,
+            "scoreTimeStd": 0.004354308211415448
+        },
+        {
+            "params": {
+                "C": 10.0,
+                "penalty": "l2"
+            },
+            "score": 0.953180351790815,
+            "scoreStd": 0.01068087095105098,
+            "fitTime": 0.021,
+            "fitTimeStd": 0.00593295878967653,
+            "scoreTime": 0.0304,
+            "scoreTimeStd": 0.0040298883359219774
+        },
+        {
+            "params": {
+                "C": 1.0,
+                "penalty": "l2"
+            },
+            "score": 0.9530284225046298,
+            "scoreStd": 0.010292811421309785,
+            "fitTime": 0.0254,
+            "fitTimeStd": 0.007552483035399682,
+            "scoreTime": 0.030600000000000002,
+            "scoreTimeStd": 0.0057480431452799656
+        },
+        {
+            "params": {
+                "C": 100.0,
+                "penalty": "l2"
+            },
+            "score": 0.9531802495010304,
+            "scoreStd": 0.010741710348653498,
+            "fitTime": 0.0254,
+            "fitTimeStd": 0.005388877434122991,
+            "scoreTime": 0.0246,
+            "scoreTimeStd": 0.007364781055808788
+        }
+    ],
+    "lmCoefficients": {
+        "variables": [
+            "Beauty",
+            "shipping_cost",
+            "season_SpringWinter",
+            "Electronics",
+            "season_SpringSpring",
+            "material_quality",
+            "competition_level",
+            "customer_reviews",
+            "Apparel",
+            "Toys",
+            "price",
+            "marketing_budget",
+            "season_SpringSummer",
+            "w2_price_max",
+            "Home",
+            "season_SpringFall",
+            "Sports",
+            "dummy:season:Winter",
+            "dummy:season:Summer",
+            "dummy:season:Fall",
+            "dummy:category:Electronics",
+            "dummy:category:Apparel",
+            "dummy:category:Home",
+            "dummy:category:Sports",
+            "dummy:category:Beauty"
+        ],
+        "coefs": [
+            0.10000390867588964,
+            -0.9517455507420497,
+            -0.01848206142300106,
+            -0.19254200506926156,
+            0.06115011114494506,
+            1.498223460050172,
+            -1.3442648795969236,
+            1.2987232308212504,
+            0.10990156351134683,
+            -0.23534148431368207,
+            -1.0485255072150435,
+            3.6657528379597104,
+            -0.012094380449060659,
+            -1.0485255072150435,
+            0.19327314667323736,
+            -0.030350339367002387,
+            0.029659678189600726,
+            0.10503717060638369,
+            0.10744610648949979,
+            0.09881444602279023,
+            0.04782441363186622,
+            0.15952013865737769,
+            0.13338790145076693,
+            0.06258531470555033,
+            0.07292833209500878
+        ],
+        "interceptStderr": null,
+        "interceptTstat": null,
+        "interceptPvalue": null,
+        "interceptCoef": 0.44891642998007936,
+        "rescaledCoefs": [
+            0.33836087524688985,
+            -0.5418713175727196,
+            -0.042559953761542015,
+            -0.418458650532013,
+            0.14159313307125962,
+            0.8507057633278265,
+            -1.1362707142643385,
+            1.7751896623274817,
+            0.2539119931396415,
+            -0.8359706535597967,
+            -0.03283172155935672,
+            0.0018261436553085749,
+            -0.027880974379677077,
+            -0.03283172155935672,
+            0.5481630596522594,
+            -0.07012015948566978,
+            0.09187081016557112,
+            0.10503717060638369,
+            0.10744610648949979,
+            0.09881444602279023,
+            0.04782441363186622,
+            0.15952013865737769,
+            0.13338790145076693,
+            0.06258531470555033,
+            0.07292833209500878
+        ],
+        "rescaledInterceptCoef": -2.966159068228465
+    },
+    "probaAware": true
+}

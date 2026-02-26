@@ -1,0 +1,26 @@
+{
+  "columns": [
+    {"name":"price","type":"double"},
+    {"name":"shipping_cost","type":"double"},
+    {"name":"marketing_budget","type":"double"},
+    {"name":"material_quality","type":"double"},
+    {"name":"category","type":"string"},
+    {"name":"Electronics","type":"bigint"},
+    {"name":"Apparel","type":"bigint"},
+    {"name":"Home","type":"bigint"},
+    {"name":"Sports","type":"bigint"},
+    {"name":"Toys","type":"bigint"},
+    {"name":"Beauty","type":"bigint"},
+    {"name":"season","type":"string"},
+    {"name":"season_SpringWinter","type":"bigint"},
+    {"name":"season_SpringFall","type":"bigint"},
+    {"name":"season_SpringSpring","type":"bigint"},
+    {"name":"season_SpringSummer","type":"bigint"},
+    {"name":"customer_reviews","type":"double"},
+    {"name":"competition_level","type":"bigint"},
+    {"name":"is_bestseller","type":"bigint"},
+    {"name":"w2_price_min","type":"double"},
+    {"name":"w2_price_max","type":"double"}
+  ],
+  "userModified": true
+}

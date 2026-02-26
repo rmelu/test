@@ -1,0 +1,100 @@
+{
+    "startedAt": 1772040534254,
+    "gridSize": 5,
+    "nThreads": 4,
+    "nSplits": 5,
+    "metric": "ROC_AUC",
+    "timeout": null,
+    "gridPoints": [
+        {
+            "finishedAt": 1772040534355,
+            "score": 0.9497334458872617,
+            "testScoreGibMean": 0.9497334458872617,
+            "testScoreMean": 0.9497334458872617,
+            "testScoreStd": 0.010180253777599818,
+            "trainScoreMean": 0.9548705454420828,
+            "trainScoreStd": 0.0030055303025508353,
+            "time": 255,
+            "fitTimeMean": 24.2,
+            "fitTimeStd": 5.775811631277461,
+            "scoreTimeMean": 26.8,
+            "scoreTimeStd": 3.4871191548325386,
+            "parameters": {
+                "C": 0.1,
+                "penalty": "l2"
+            }
+        },
+        {
+            "finishedAt": 1772040534446,
+            "score": 0.9376157119392632,
+            "testScoreGibMean": 0.9376157119392632,
+            "testScoreMean": 0.9376157119392632,
+            "testScoreStd": 0.008571646756750345,
+            "trainScoreMean": 0.943044986476765,
+            "trainScoreStd": 0.0026506160795822663,
+            "time": 273,
+            "fitTimeMean": 22.8,
+            "fitTimeStd": 3.9698866482558417,
+            "scoreTimeMean": 31.8,
+            "scoreTimeStd": 4.354308211415448,
+            "parameters": {
+                "C": 0.01,
+                "penalty": "l2"
+            }
+        },
+        {
+            "finishedAt": 1772040534489,
+            "score": 0.953180351790815,
+            "testScoreGibMean": 0.953180351790815,
+            "testScoreMean": 0.953180351790815,
+            "testScoreStd": 0.01068087095105098,
+            "trainScoreMean": 0.9583307487546833,
+            "trainScoreStd": 0.0030892110341988062,
+            "time": 257,
+            "fitTimeMean": 21.0,
+            "fitTimeStd": 5.932958789676531,
+            "scoreTimeMean": 30.4,
+            "scoreTimeStd": 4.029888335921977,
+            "parameters": {
+                "C": 10.0,
+                "penalty": "l2"
+            }
+        },
+        {
+            "finishedAt": 1772040534572,
+            "score": 0.9530284225046298,
+            "testScoreGibMean": 0.9530284225046298,
+            "testScoreMean": 0.9530284225046298,
+            "testScoreStd": 0.010292811421309785,
+            "trainScoreMean": 0.9579702911210378,
+            "trainScoreStd": 0.003074865648936429,
+            "time": 280,
+            "fitTimeMean": 25.4,
+            "fitTimeStd": 7.552483035399682,
+            "scoreTimeMean": 30.6,
+            "scoreTimeStd": 5.748043145279966,
+            "parameters": {
+                "C": 1.0,
+                "penalty": "l2"
+            }
+        },
+        {
+            "finishedAt": 1772040534626,
+            "score": 0.9531802495010304,
+            "testScoreGibMean": 0.9531802495010304,
+            "testScoreMean": 0.9531802495010304,
+            "testScoreStd": 0.010741710348653498,
+            "trainScoreMean": 0.9583676105060399,
+            "trainScoreStd": 0.0030696054417503793,
+            "time": 250,
+            "fitTimeMean": 25.4,
+            "fitTimeStd": 5.388877434122992,
+            "scoreTimeMean": 24.6,
+            "scoreTimeStd": 7.3647810558087885,
+            "parameters": {
+                "C": 100.0,
+                "penalty": "l2"
+            }
+        }
+    ]
+}

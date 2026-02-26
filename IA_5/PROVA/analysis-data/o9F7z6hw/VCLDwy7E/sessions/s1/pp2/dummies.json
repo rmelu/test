@@ -1,0 +1,22 @@
+{
+    "details": {
+        "season": {
+            "levels": [
+                "Winter",
+                "Summer",
+                "Fall"
+            ],
+            "with_others": false
+        },
+        "category": {
+            "levels": [
+                "Electronics",
+                "Apparel",
+                "Home",
+                "Sports",
+                "Beauty"
+            ],
+            "with_others": false
+        }
+    }
+}

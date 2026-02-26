@@ -1,0 +1,48 @@
+{
+    "startedAt": 1772114944693,
+    "gridSize": 2,
+    "nThreads": 4,
+    "nSplits": 5,
+    "metric": "ROC_AUC",
+    "timeout": null,
+    "gridPoints": [
+        {
+            "finishedAt": 1772114992335,
+            "score": 0.5765998180824738,
+            "testScoreGibMean": 0.5765998180824738,
+            "testScoreMean": 0.5765998180824738,
+            "testScoreStd": 0.11368426244876768,
+            "trainScoreMean": 0.5773889632322117,
+            "trainScoreStd": 0.1068571712324821,
+            "time": 123100,
+            "fitTimeMean": 24036.8,
+            "fitTimeStd": 1036.574242396559,
+            "scoreTimeMean": 583.2,
+            "scoreTimeStd": 60.79605250343151,
+            "parameters": {
+                "hidden_layers": 2,
+                "lr": 0.001,
+                "units": 16
+            }
+        },
+        {
+            "finishedAt": 1772114998310,
+            "score": 0.5540729654289122,
+            "testScoreGibMean": 0.5540729654289122,
+            "testScoreMean": 0.5540729654289122,
+            "testScoreStd": 0.01465152972905496,
+            "trainScoreMean": 0.5605554465226102,
+            "trainScoreStd": 0.005164492780264001,
+            "time": 79961,
+            "fitTimeMean": 15628.4,
+            "fitTimeStd": 7844.134690327544,
+            "scoreTimeMean": 363.8,
+            "scoreTimeStd": 240.21606940419284,
+            "parameters": {
+                "hidden_layers": 2,
+                "lr": 0.001,
+                "units": 8
+            }
+        }
+    ]
+}

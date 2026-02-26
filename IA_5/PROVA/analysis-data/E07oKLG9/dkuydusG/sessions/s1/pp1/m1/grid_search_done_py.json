@@ -1,0 +1,162 @@
+[
+    {
+        "test_score_gib": 0.6729143947655398,
+        "train_score": 0.6814683091936842,
+        "test_score": 0.6729143947655398,
+        "num_samples": 243,
+        "fit_time": 24337,
+        "score_time": 611,
+        "time": 24948,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 16
+        },
+        "done_at": 1772114969652,
+        "split_id": 0
+    },
+    {
+        "test_score_gib": 0.40354858675469363,
+        "train_score": 0.384504615701098,
+        "test_score": 0.40354858675469363,
+        "num_samples": 242,
+        "fit_time": 24347,
+        "score_time": 612,
+        "time": 24959,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 16
+        },
+        "done_at": 1772114969666,
+        "split_id": 1
+    },
+    {
+        "test_score_gib": 0.7037342686197648,
+        "train_score": 0.67181808051977,
+        "test_score": 0.7037342686197648,
+        "num_samples": 242,
+        "fit_time": 25046,
+        "score_time": 469,
+        "time": 25515,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 16
+        },
+        "done_at": 1772114970226,
+        "split_id": 2
+    },
+    {
+        "test_score_gib": 0.48811813186813185,
+        "train_score": 0.5821922506409212,
+        "test_score": 0.48811813186813185,
+        "num_samples": 242,
+        "fit_time": 24422,
+        "score_time": 579,
+        "time": 25001,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 16
+        },
+        "done_at": 1772114969716,
+        "split_id": 3
+    },
+    {
+        "test_score_gib": 0.6142857142857143,
+        "train_score": 0.5665314801635957,
+        "test_score": 0.6142857142857143,
+        "num_samples": 242,
+        "fit_time": 22032,
+        "score_time": 645,
+        "time": 22677,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 16
+        },
+        "done_at": 1772114992335,
+        "split_id": 4
+    },
+    {
+        "test_score_gib": 0.5661123227917121,
+        "train_score": 0.5577311306977304,
+        "test_score": 0.5661123227917121,
+        "num_samples": 243,
+        "fit_time": 22318,
+        "score_time": 637,
+        "time": 22955,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 8
+        },
+        "done_at": 1772114992629,
+        "split_id": 0
+    },
+    {
+        "test_score_gib": 0.5264424730073585,
+        "train_score": 0.5700433713046534,
+        "test_score": 0.5264424730073585,
+        "num_samples": 242,
+        "fit_time": 21772,
+        "score_time": 532,
+        "time": 22304,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 8
+        },
+        "done_at": 1772114992026,
+        "split_id": 1
+    },
+    {
+        "test_score_gib": 0.5626160511656694,
+        "train_score": 0.5590891168882375,
+        "test_score": 0.5626160511656694,
+        "num_samples": 242,
+        "fit_time": 22004,
+        "score_time": 498,
+        "time": 22502,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 8
+        },
+        "done_at": 1772114992733,
+        "split_id": 2
+    },
+    {
+        "test_score_gib": 0.5633928571428573,
+        "train_score": 0.5548126966706394,
+        "test_score": 0.5633928571428573,
+        "num_samples": 242,
+        "fit_time": 6125,
+        "score_time": 107,
+        "time": 6232,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 8
+        },
+        "done_at": 1772114998263,
+        "split_id": 3
+    },
+    {
+        "test_score_gib": 0.5517513736263736,
+        "train_score": 0.5611125877783398,
+        "test_score": 0.5517513736263736,
+        "num_samples": 242,
+        "fit_time": 5923,
+        "score_time": 45,
+        "time": 5968,
+        "parameters": {
+            "hidden_layers": 2,
+            "lr": 0.001,
+            "units": 8
+        },
+        "done_at": 1772114998310,
+        "split_id": 4
+    }
+]

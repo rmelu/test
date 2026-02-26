@@ -1,0 +1,50 @@
+{
+  "starred": false,
+  "clusterMetas": {},
+  "sessionName": "Traing_26/02",
+  "customMeta": {
+    "kv": {}
+  },
+  "tags": [],
+  "activeClassifierThreshold": 0.5,
+  "description": "\"DEEP NEURAL NETWORK: 2 LAYERS (16-8 UNITS), BATCH SIZE 32, LEARNING RATE 0.001  - CONFIGURAZIONE PROF\"",
+  "name": "Deep Neural Network (Traing_26/02)",
+  "labels": [
+    {
+      "key": "trainDataset:dataset-name",
+      "value": "dataset_previsione_domanda_prepared_windows_prepared"
+    },
+    {
+      "key": "testDataset:dataset-name",
+      "value": "dataset_previsione_domanda_prepared_windows_prepared"
+    },
+    {
+      "key": "evaluationDataset:dataset-name",
+      "value": "dataset_previsione_domanda_prepared_windows_prepared"
+    },
+    {
+      "key": "model:algorithm",
+      "value": "DEEP_NEURAL_NETWORK_CLASSIFICATION"
+    },
+    {
+      "key": "model:name",
+      "value": "Deep Neural Network (Traing_26/02)"
+    },
+    {
+      "key": "model:session-name",
+      "value": "Traing_26/02"
+    },
+    {
+      "key": "model:date",
+      "value": "2026-02-26T14:10:18.510+0000"
+    },
+    {
+      "key": "evaluation:date",
+      "value": "2026-02-26T14:10:18.510+0000"
+    },
+    {
+      "key": "PRIMO TEST",
+      "value": "DNN_16_8_BS32"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+    "per_feature": {
+        "Beauty": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.09661436829066887,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.2955539957240043
+            },
+            "missing_impute_with_value": 0.09661436829066887
+        },
+        "shipping_cost": {
+            "stats": {
+                "min": 2.66,
+                "average": 5.258067712634187,
+                "median": 4.84,
+                "max": 15.91,
+                "p99": 11.222000000000017,
+                "std": 1.7564051092523913
+            },
+            "missing_impute_with_value": 5.258067712634187
+        },
+        "season_SpringWinter": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.2518579686209744,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.43425943379905174
+            },
+            "missing_impute_with_value": 0.2518579686209744
+        },
+        "is_bestseller": {
+            "stats": {}
+        },
+        "Electronics": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.30388109000825764,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.46012193755457254
+            },
+            "missing_impute_with_value": 0.30388109000825764
+        },
+        "w2_price_min": {
+            "stats": {}
+        },
+        "season_SpringSpring": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.2477291494632535,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.4318720111530411
+            },
+            "missing_impute_with_value": 0.2477291494632535
+        },
+        "material_quality": {
+            "stats": {
+                "min": 1.0,
+                "average": 5.924029727497936,
+                "median": 6.0,
+                "max": 10.0,
+                "p99": 10.0,
+                "std": 1.7611535323204568
+            },
+            "missing_impute_with_value": 5.924029727497936
+        },
+        "competition_level": {
+            "stats": {
+                "min": 1.0,
+                "average": 3.0198183319570604,
+                "median": 3.0,
+                "max": 5.0,
+                "p99": 5.0,
+                "std": 1.1830498337425233
+            },
+            "missing_impute_with_value": 3.0198183319570604
+        },
+        "customer_reviews": {
+            "stats": {
+                "min": 1.0,
+                "average": 2.8732452518579685,
+                "median": 2.9,
+                "max": 4.9,
+                "p99": 4.5,
+                "std": 0.7315968870157075
+            },
+            "missing_impute_with_value": 2.8732452518579685
+        },
+        "Apparel": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.24938067712634188,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.4328332905917734
+            },
+            "missing_impute_with_value": 0.24938067712634188
+        },
+        "Toys": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.08670520231213873,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.2815188347958535
+            },
+            "missing_impute_with_value": 0.08670520231213873
+        },
+        "price": {
+            "stats": {
+                "min": 4.99,
+                "average": 42.9926259289843,
+                "median": 34.49,
+                "max": 249.99,
+                "p99": 164.3890000000002,
+                "std": 31.936354763468806
+            },
+            "missing_impute_with_value": 42.9926259289843
+        },
+        "marketing_budget": {
+            "stats": {
+                "min": 50.0,
+                "average": 1309.7167630057804,
+                "median": 624.0,
+                "max": 20000.0,
+                "p99": 9525.900000000007,
+                "std": 2007.3737503089728
+            },
+            "missing_impute_with_value": 1309.7167630057804
+        },
+        "season": {
+            "stats": {
+                "mostFrequentValue": "Winter",
+                "leastFrequentValue": "Spring"
+            },
+            "dropped_modality": "Spring",
+            "category_possible_values": [
+                "Winter",
+                "Summer",
+                "Fall"
+            ],
+            "category_possible_counts": [
+                305,
+                304,
+                302
+            ]
+        },
+        "season_SpringSummer": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.2510322047894302,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.4337861469388408
+            },
+            "missing_impute_with_value": 0.2510322047894302
+        },
+        "w2_price_max": {
+            "stats": {
+                "min": 4.99,
+                "average": 42.9926259289843,
+                "median": 34.49,
+                "max": 249.99,
+                "p99": 164.3890000000002,
+                "std": 31.936354763468806
+            },
+            "missing_impute_with_value": 42.9926259289843
+        },
+        "category": {
+            "stats": {
+                "mostFrequentValue": "Electronics",
+                "leastFrequentValue": "Toys"
+            },
+            "dropped_modality": "Toys",
+            "category_possible_values": [
+                "Electronics",
+                "Apparel",
+                "Home",
+                "Sports",
+                "Beauty"
+            ],
+            "category_possible_counts": [
+                368,
+                302,
+                176,
+                143,
+                117
+            ]
+        },
+        "Home": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.1453344343517754,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.3525833112429081
+            },
+            "missing_impute_with_value": 0.1453344343517754
+        },
+        "season_SpringFall": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.24938067712634188,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.43283329059177317
+            },
+            "missing_impute_with_value": 0.24938067712634188
+        },
+        "Sports": {
+            "stats": {
+                "min": 0.0,
+                "average": 0.1180842279108175,
+                "median": 0.0,
+                "max": 1.0,
+                "p99": 1.0,
+                "std": 0.32284115200625263
+            },
+            "missing_impute_with_value": 0.1180842279108175
+        }
+    },
+    "feature_order": [
+        "Beauty",
+        "shipping_cost",
+        "season_SpringWinter",
+        "is_bestseller",
+        "Electronics",
+        "w2_price_min",
+        "season_SpringSpring",
+        "material_quality",
+        "competition_level",
+        "customer_reviews",
+        "Apparel",
+        "Toys",
+        "price",
+        "marketing_budget",
+        "season",
+        "season_SpringSummer",
+        "w2_price_max",
+        "category",
+        "Home",
+        "season_SpringFall",
+        "Sports"
+    ]
+}

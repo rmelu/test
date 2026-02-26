@@ -1,0 +1,49 @@
+pandas==2.2.3
+sqlalchemy==2.0.44
+psycopg2-binary==2.9.11
+matplotlib==3.10.7
+seaborn==0.13.2
+jupyter
+ipykernel==7.1.0
+scikit-learn==1.7.2
+pyspark==4.0.1
+apache-airflow==3.1.3
+
+#pip install -r requirements_project.txt
+
+"""
+🔥 PySpark (4.0.1)
+
+    È la libreria Python di Apache Spark, un framework per elaborare big data.
+
+    Serve quando i dati sono troppo grandi per Pandas o SQL su un singolo PC.
+
+    Con PySpark puoi:
+
+        Leggere enormi dataset (CSV, JSON, database, streaming).
+
+        Fare trasformazioni e aggregazioni distribuite su più macchine.
+
+        Usare moduli integrati per SQL, machine learning (MLlib), grafi e streaming. 👉 In pratica: è come avere un “Pandas gigante” che lavora su cluster, utile quando i dati diventano enormi.
+
+🔄 Apache Airflow (3.1.3)
+
+    È un orchestratore di workflow ETL (estrazione, trasformazione, caricamento).
+
+    Serve per automatizzare e schedulare pipeline di dati.
+
+    Con Airflow puoi:
+
+        Definire flussi di lavoro in Python (chiamati DAG, Directed Acyclic Graph).
+
+        Pianificare job (es. ogni notte estrai dati da OLTP → pulisci → carica nel DW).
+
+        Monitorare lo stato dei task con una interfaccia web. 👉 In pratica: è il “regista” che organizza e controlla i tuoi script di data pipeline.
+
+📌 Differenza chiave:
+
+    PySpark → lavora direttamente sui dati (pulizia, aggregazione, analisi su larga scala).
+
+    Airflow → gestisce quando e come i tuoi script vengono eseguiti, orchestrando l’intero processo.
+
+"""

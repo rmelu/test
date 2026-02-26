@@ -1,0 +1,23 @@
+{
+    "absoluteImportance": {
+        "Beauty": 0.0026920667631101527,
+        "shipping_cost": 0.0035248438663082805,
+        "season_SpringWinter": 0.002150687394154614,
+        "Electronics": 0.002028141231036666,
+        "season_SpringSpring": 0.0038050495668532944,
+        "material_quality": 0.0025731481347666587,
+        "competition_level": 0.00180712279160365,
+        "customer_reviews": 0.009633896890895555,
+        "Apparel": 0.0035412403123256946,
+        "Toys": 0.0006460342317614798,
+        "price": 0.0014111894435912661,
+        "marketing_budget": 0.0018730671983577523,
+        "season": 0.004694269559302,
+        "season_SpringSummer": 0.0010436228477329064,
+        "w2_price_max": 0.0010552108962225506,
+        "category": 0.002764971435150802,
+        "Home": 0.0013969662513849312,
+        "season_SpringFall": 0.0015987407353376891,
+        "Sports": 0.005120242115001997
+    }
+}

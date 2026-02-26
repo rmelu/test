@@ -1,0 +1,41 @@
+{
+    "backend": "PY_MEMORY",
+    "algorithm_name": "FOREST_CLASSIFIER",
+    "columns": [
+        "Beauty",
+        "shipping_cost",
+        "season_SpringWinter",
+        "Electronics",
+        "season_SpringSpring",
+        "material_quality",
+        "competition_level",
+        "customer_reviews",
+        "Apparel",
+        "Toys",
+        "price",
+        "marketing_budget",
+        "season_SpringSummer",
+        "w2_price_max",
+        "Home",
+        "season_SpringFall",
+        "Sports",
+        "dummy:season:Winter",
+        "dummy:season:Summer",
+        "dummy:season:Fall",
+        "dummy:season:Spring",
+        "dummy:season:N/A",
+        "dummy:season:__Others__",
+        "dummy:category:Electronics",
+        "dummy:category:Apparel",
+        "dummy:category:Home",
+        "dummy:category:Sports",
+        "dummy:category:Beauty",
+        "dummy:category:Toys",
+        "dummy:category:N/A",
+        "dummy:category:__Others__"
+    ],
+    "classes": [
+        "0",
+        "1"
+    ]
+}

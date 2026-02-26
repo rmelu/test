@@ -1,0 +1,21 @@
+{
+    "resolved": {
+        "algorithm": "DEEP_NEURAL_NETWORK_CLASSIFICATION",
+        "skipExpensiveReports": false,
+        "deep_neural_network": {
+            "learning_rate": 0.001,
+            "hidden_layers": 2,
+            "units": 16,
+            "max_epochs": 50,
+            "batch_size": 32,
+            "epochs": 50,
+            "dropout": 0.0,
+            "reg_l2": 0.0,
+            "reg_l1": 0.0,
+            "early_stopping_enabled": true,
+            "early_stopping_patience": 5,
+            "early_stopping_threshold": 0.0001
+        }
+    },
+    "other": {}
+}

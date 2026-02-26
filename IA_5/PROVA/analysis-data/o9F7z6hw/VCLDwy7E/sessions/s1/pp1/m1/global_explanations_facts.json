@@ -1,0 +1,64 @@
+{
+    "perClassFacts": {
+        "unique": {
+            "marketing_budget": {
+                "impact": 0.6274574974553689,
+                "rank": 1,
+                "feature": "marketing_budget",
+                "correlation": 0.9005788515766562,
+                "type": "NUMERICAL"
+            },
+            "customer_reviews": {
+                "impact": 0.5746269991537151,
+                "rank": 2,
+                "feature": "customer_reviews",
+                "correlation": 0.910284712465969,
+                "type": "NUMERICAL"
+            },
+            "material_quality": {
+                "impact": 0.49360389545380673,
+                "rank": 3,
+                "feature": "material_quality",
+                "correlation": 0.884863015908283,
+                "type": "NUMERICAL"
+            },
+            "w2_price_max": {
+                "impact": 0.3783963040675898,
+                "rank": 4,
+                "feature": "w2_price_max",
+                "correlation": -0.762697460669614,
+                "type": "NUMERICAL"
+            },
+            "price": {
+                "impact": 0.36318049980878203,
+                "rank": 5,
+                "feature": "price",
+                "correlation": -0.795632530550677,
+                "type": "NUMERICAL"
+            },
+            "competition_level": {
+                "impact": 0.31473260862395147,
+                "rank": 6,
+                "feature": "competition_level",
+                "correlation": -0.8421601823458419,
+                "type": "NUMERICAL"
+            },
+            "shipping_cost": {
+                "impact": 0.25384853441693156,
+                "rank": 7,
+                "feature": "shipping_cost",
+                "correlation": -0.8128279495357709,
+                "type": "NUMERICAL"
+            },
+            "category": {
+                "impact": 0.09714121473526498,
+                "rank": 8,
+                "feature": "category",
+                "positiveCategoricalValue": "Apparel",
+                "negativeCategoricalValue": "Electronics",
+                "infoGain": 0.5812698342424901,
+                "type": "CATEGORICAL"
+            }
+        }
+    }
+}

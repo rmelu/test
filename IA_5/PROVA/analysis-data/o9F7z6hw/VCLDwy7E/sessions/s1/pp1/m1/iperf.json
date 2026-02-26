@@ -1,0 +1,102 @@
+{
+    "modelInputNRows": 1211,
+    "modelInputNCols": 31,
+    "modelInputIsSparse": false,
+    "modelInputMemory": 300328,
+    "usedGridSearch": true,
+    "gridSize": 2,
+    "gridBestScore": 0.944552844714373,
+    "gridCells": [
+        {
+            "params": {
+                "max_depth": 6,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "n_estimators": 100,
+                "min_samples_split": 3
+            },
+            "score": 0.9416293688765812,
+            "scoreStd": 0.016282314027883896,
+            "fitTime": 0.8553999999999999,
+            "fitTimeStd": 0.029689055222421615,
+            "scoreTime": 0.3048,
+            "scoreTimeStd": 0.02500719896349849
+        },
+        {
+            "params": {
+                "max_depth": 14,
+                "max_features": "sqrt",
+                "min_samples_leaf": 1,
+                "n_estimators": 100,
+                "min_samples_split": 3
+            },
+            "score": 0.944552844714373,
+            "scoreStd": 0.016913052857143934,
+            "fitTime": 0.7312000000000001,
+            "fitTimeStd": 0.17279513882051195,
+            "scoreTime": 0.2834,
+            "scoreTimeStd": 0.11056871166835579
+        }
+    ],
+    "rawImportance": {
+        "variables": [
+            "Beauty",
+            "shipping_cost",
+            "season_SpringWinter",
+            "Electronics",
+            "season_SpringSpring",
+            "material_quality",
+            "competition_level",
+            "customer_reviews",
+            "Apparel",
+            "Toys",
+            "price",
+            "marketing_budget",
+            "season_SpringSummer",
+            "w2_price_max",
+            "Home",
+            "season_SpringFall",
+            "Sports",
+            "dummy:season:Winter",
+            "dummy:season:Summer",
+            "dummy:season:Fall",
+            "dummy:season:Spring",
+            "dummy:category:Electronics",
+            "dummy:category:Apparel",
+            "dummy:category:Home",
+            "dummy:category:Sports",
+            "dummy:category:Beauty",
+            "dummy:category:Toys"
+        ],
+        "importances": [
+            0.004133579288426115,
+            0.09471376173223611,
+            0.006065485819490129,
+            0.005802525736834022,
+            0.005328256847627031,
+            0.1333440750920372,
+            0.055755371778524944,
+            0.14738339424901514,
+            0.005801114789832304,
+            0.004160591364390146,
+            0.12440034164648317,
+            0.21982195448175398,
+            0.005731185969255172,
+            0.12010673548206781,
+            0.0045664075702282385,
+            0.005711294557576344,
+            0.005499377449970979,
+            0.006230422137483404,
+            0.0049412630673076885,
+            0.005737670975364375,
+            0.005541957110915414,
+            0.006552428196189204,
+            0.005781599428073255,
+            0.004530403257871162,
+            0.004600622266412911,
+            0.0033018109316744547,
+            0.004456368772959209
+        ]
+    },
+    "probaAware": true
+}

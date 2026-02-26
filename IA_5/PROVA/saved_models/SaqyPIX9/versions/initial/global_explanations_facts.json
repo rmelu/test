@@ -1,0 +1,27 @@
+{
+    "perClassFacts": {
+        "unique": {
+            "customer_reviews": {
+                "impact": 0.00963389689089556,
+                "rank": 1,
+                "feature": "customer_reviews",
+                "correlation": 0.9414040019165248,
+                "type": "NUMERICAL"
+            },
+            "shipping_cost": {
+                "impact": 0.0035248438663082813,
+                "rank": 6,
+                "feature": "shipping_cost",
+                "correlation": -0.7793258938683277,
+                "type": "NUMERICAL"
+            },
+            "material_quality": {
+                "impact": 0.002573148134766658,
+                "rank": 9,
+                "feature": "material_quality",
+                "correlation": 0.7304339519611237,
+                "type": "NUMERICAL"
+            }
+        }
+    }
+}
